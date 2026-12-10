@@ -6,6 +6,8 @@ All notable changes to [bio-dts](https://github.com/nikku/bio-dts) are documente
 
 _**Note:** Yet to be released changes appear here._
 
+* `DEPS`: update to `recast@0.24.3`
+
 ## 0.16.0
 
 * `DEPS`: update to `@babel/parser@7.29.9`
