@@ -3,7 +3,9 @@
   "version": "0.16.1",
   "description": "Generate sane and clean types from JavaScript sources",
   "type": "module",
-  "bin": "./bin/cmd.js",
+  "bin": {
+    "bio-dts": "bin/cmd.js"
+  },
   "main": "./index.js",
   "exports": {
     ".": "./index.js",
@@ -24,7 +26,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/nikku/bio-dts"
+    "url": "git+https://github.com/nikku/bio-dts.git"
   },
   "author": "Nico Rehwaldt",
   "license": "MIT",
